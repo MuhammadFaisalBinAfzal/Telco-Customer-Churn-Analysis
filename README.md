@@ -5,7 +5,7 @@ An end-to-end Exploratory Data Analysis (EDA) pipeline engineered to ingest, cle
 
 ---
 
-## 🚀 Key Features
+## Key Features
 
 * **Automated Data Cleansing:** Detects and handles type-casting anomalies, string-to-numeric mutations (such as resolving whitespace anomalies in `TotalCharges`), and features mapping for enhanced readability.
 * **Proportional Attrition Mapping:** Utilizes high-impact visualizations (pie charts, distribution plots) to isolate the baseline churn metrics.
@@ -14,7 +14,7 @@ An end-to-end Exploratory Data Analysis (EDA) pipeline engineered to ingest, cle
 
 ---
 
-## 🛠️ Architecture & Workflow
+## Architecture & Workflow
 
 ### 1. Ingestion & Data Hygiene
 
@@ -30,7 +30,7 @@ An end-to-end Exploratory Data Analysis (EDA) pipeline engineered to ingest, cle
 
 ---
 
-## 📊 Key Insights Extracted
+## Key Insights Extracted
 
 Based on the pipeline's diagnostic run, several critical friction points were identified:
 
@@ -43,7 +43,7 @@ Based on the pipeline's diagnostic run, several critical friction points were id
 
 ---
 
-## 💻 Technical Stack
+## Technical Stack
 
 * **Language:** Python 3.10+
 * **Data Manipulation:** Pandas, NumPy
@@ -51,7 +51,7 @@ Based on the pipeline's diagnostic run, several critical friction points were id
 
 ---
 
-## ⚙️ Installation & Usage
+## Installation & Usage
 
 ### Prerequisites
 
@@ -86,7 +86,7 @@ plt.show()
 
 ---
 
-## 📈 Sample Visual Output Dashboard
+## Sample Visual Output Dashboard
 
 The pipeline automatically generates structured categorical matrix grids to isolate features seamlessly:
 
